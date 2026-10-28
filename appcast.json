@@ -1,7 +1,7 @@
 {
   "version": "0.9.3",
-  "build": "202610080031",
+  "build": "202610282202",
   "url": "https://github.com/Jamss-dev/metal-corsa-releases/releases/download/v0.9.3/Metal-Corsa.zip",
-  "notes": "DLC you don't own and the game's own files are no longer shown as broken.",
+  "notes": "Bug fixes: Game Settings no longer stretches the window off-screen when the AI panel is open.",
   "minimumSystemVersion": "14.0"
 }
