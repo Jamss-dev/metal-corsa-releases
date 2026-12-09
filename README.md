@@ -5,9 +5,9 @@ Drop in mods, see where every file goes, and undo anything. No Content Manager, 
 
 ![Metal-Corsa](screenshot.png)
 
-### [⬇ Download the latest beta](https://github.com/Jamss-dev/metal-corsa-releases/releases)
+### [⬇ Download the latest release](https://github.com/Jamss-dev/metal-corsa-releases/releases)
 
-Free closed beta · Apple Silicon · macOS 14+
+Free · Apple Silicon · macOS 14+
 
 ---
 
@@ -35,7 +35,7 @@ Metal-Corsa doesn't include the game or any mods.
 2. Open it. It's signed and notarized by Apple, so it starts like any other Mac app.
 3. Let it find your CrossOver bottle, then run **Health** once.
 
-**Updates:** the app shows **Update available** at the bottom right when a new beta is out. Download it and replace the app in Applications. Your library, backups and settings stay.
+**Updates:** the app shows **Update available** at the bottom right when a new version is out. Download it and replace the app in Applications. Your library, backups and settings stay.
 
 ## Feedback & bugs
 
@@ -48,4 +48,4 @@ Join the [Discord](https://discord.gg/STHzE5e886) and post in **#dev-log** with 
 
 ---
 
-<sub>Metal-Corsa is an unofficial tool, not affiliated with or endorsed by Kunos Simulazioni, 505 Games, CodeWeavers, or the authors of Custom Shaders Patch, Pure or Content Manager. Beta builds are pre-release software: keep your own backups of content you can't download again. The app is proprietary; see the in-app license. This repo contains downloads only, no source code.</sub>
+<sub>Metal-Corsa is an unofficial tool, not affiliated with or endorsed by Kunos Simulazioni, 505 Games, CodeWeavers, or the authors of Custom Shaders Patch, Pure or Content Manager. Keep your own backups of content you can't download again. The app is proprietary; see the in-app license. This repo contains downloads only, no source code.</sub>
