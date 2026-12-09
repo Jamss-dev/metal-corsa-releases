@@ -25,7 +25,7 @@ Free · Apple Silicon · macOS 14+
 
 - Apple Silicon Mac (M1 or newer)
 - macOS 14 Sonoma or later
-- CrossOver 25, with Assetto Corsa from Steam already working in a bottle (Custom Shaders Patch doesn't work on CrossOver 26 yet)
+- CrossOver 25 or 26 (tested on 26.3), with Assetto Corsa from Steam already working in a bottle. On CrossOver 26, start the game with **Drive!**: it applies the fixes Custom Shaders Patch needs there
 
 Metal-Corsa doesn't include the game or any mods.
 
