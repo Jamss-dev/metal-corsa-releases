@@ -1,7 +1,7 @@
 {
-  "version": "0.9.3",
-  "build": "202610282202",
-  "url": "https://github.com/Jamss-dev/metal-corsa-releases/releases/download/v0.9.3/Metal-Corsa.zip",
-  "notes": "Bug fixes: Game Settings no longer stretches the window off-screen when the AI panel is open.",
+  "version": "0.9.4",
+  "build": "202612092055",
+  "url": "https://github.com/Jamss-dev/metal-corsa-releases/releases/download/v0.9.4/Metal-Corsa-0.9.4.dmg",
+  "notes": "Apple MetalFX upscaling, Drive! offline, more reliable online joins, automatic fixes for broken mod cars, every CSP version, a 3D Showroom, and a User Guide. Now notarized by Apple.",
   "minimumSystemVersion": "14.0"
 }
